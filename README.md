@@ -1,4 +1,4 @@
-# Antigravity 自动中文化插件（auto-chinese-title）
+# Antigravity 中文任务名与状态助手（antigravity-cn-titles）
 
 让 Antigravity 桌面端的左侧任务标题与运行状态自动变成简体中文，Windows 端支持**免 Python 零依赖**开箱即用。
 
@@ -26,18 +26,18 @@
 
 ## 安装方法
 ### 方法一：Windows 一键安装包（推荐，免环境零依赖）
-1. 前往右侧 **[Releases（发行版）](https://github.com/zhaozhuohao12138-source/antigravity-auto-chinese/releases)** 下载最新版 `Antigravity-Auto-Chinese-Installer.exe`。
+1. 前往右侧 **[Releases（发行版）](https://github.com/zhaozhuohao12138-source/antigravity-cn-titles/releases)** 下载最新版 `Antigravity-Auto-Chinese-Installer.exe`。
 2. 双击运行后可查看当前安装状态、运行引擎与思考转译联动状态，点击 **「一键安装 / 更新」** 即可（支持在同一界面随时 **「一键卸载」**、打开插件目录或重置检测缓存）。
 3. **安全提示说明**：因开源打包的 `.exe` 未购买商业数字签名，首次运行若弹出 Windows 蓝色安全提示（SmartScreen“Windows 已保护你的电脑”），点击 **「更多信息 → 仍要运行」** 即可；安装器源码已在 [installer.py](./installer.py) 完整公开，可自行审查或重新打包。
 
 ### 方法二：Git 命令安装
 - **Windows（PowerShell）**：
   ```powershell
-  git clone https://github.com/zhaozhuohao12138-source/antigravity-auto-chinese.git "$env:USERPROFILE\.gemini\config\plugins\auto-chinese-title"
+  git clone https://github.com/zhaozhuohao12138-source/antigravity-cn-titles.git "$env:USERPROFILE\.gemini\config\plugins\auto-chinese-title"
   ```
 - **macOS / Linux**：
   ```bash
-  git clone https://github.com/zhaozhuohao12138-source/antigravity-auto-chinese.git ~/.gemini/config/plugins/auto-chinese-title
+  git clone https://github.com/zhaozhuohao12138-source/antigravity-cn-titles.git ~/.gemini/config/plugins/auto-chinese-title
   ```
 
 ### 方法三：手动下载安装
