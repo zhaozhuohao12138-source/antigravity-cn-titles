@@ -11,7 +11,12 @@
    - 若希望折叠栏内的「思考过程（Thought）」正文也实时译成中文，需配合安装 **[Obsidian Prism](https://github.com/RMvdesi/obsidian-prism)** 插件并开启其思考转译功能（`thoughtTranslate`）。
 
 ## 安装方法
-### 方法一：Git 命令安装
+### 方法一：Windows 一键安装包（推荐）
+1. 前往右侧 **[Releases（发行版）](https://github.com/zhaozhuohao12138-source/antigravity-auto-chinese/releases)** 下载最新版 `Antigravity-Auto-Chinese-Installer.exe`。
+2. 双击运行后点击 **「一键安装 / 更新」** 即可（支持在同一界面随时 **「一键卸载」**）。
+3. **安全提示说明**：因开源打包的 `.exe` 未购买商业数字签名，首次运行若弹出 Windows 蓝色安全提示（SmartScreen“Windows 已保护你的电脑”），点击 **「更多信息 → 仍要运行」** 即可；安装器源码已在 [installer.py](./installer.py) 完整公开，可自行审查或重新打包。
+
+### 方法二：Git 命令安装
 - **Windows（PowerShell）**：
   ```powershell
   git clone https://github.com/zhaozhuohao12138-source/antigravity-auto-chinese.git "$env:USERPROFILE\.gemini\config\plugins\auto-chinese-title"
@@ -21,7 +26,7 @@
   git clone https://github.com/zhaozhuohao12138-source/antigravity-auto-chinese.git ~/.gemini/config/plugins/auto-chinese-title
   ```
 
-### 方法二：手动下载安装
+### 方法三：手动下载安装
 1. 点击仓库右上角绿色 **`Code`** → **`Download ZIP`** 并解压。
 2. 将文件夹改名为 `auto-chinese-title`，放入 `用户目录/.gemini/config/plugins/` 下。
 
