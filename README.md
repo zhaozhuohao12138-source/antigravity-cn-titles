@@ -2,6 +2,16 @@
 
 让 Antigravity 桌面端的左侧任务标题与运行状态自动变成简体中文，Windows 端支持**免 Python 零依赖**开箱即用。
 
+## 效果展示
+
+### 1. 运行框状态与工具摘要对比
+| 启用前（默认英文思考与运行提示） | 启用后（中文状态与工具摘要） |
+| --- | --- |
+| ![启用前](./assets/running-before.png) | ![启用后](./assets/running-after.png) |
+
+### 2. Windows 图形化一键安装器（v1.2.0）
+![一键安装器界面](./assets/installer-ui.png)
+
 ## 功能说明
 1. **左侧任务名称自动改中文**（`Stop` 钩子 + `check_title.py` / `check_title.ps1`）
    - 每轮对话结束后自动检查当前任务标题；若为空或纯英文，则提示 Agent 自动改为简短中文标题。
