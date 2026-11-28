@@ -1,0 +1,11 @@
+{
+  "auto-chinese-title": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python check_title.py",
+        "timeout": 10
+      }
+    ]
+  }
+}
