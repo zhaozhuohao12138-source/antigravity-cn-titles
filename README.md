@@ -4,12 +4,15 @@
 
 ## 效果展示
 
-### 1. 运行框状态与工具摘要对比
+### 1. 左侧任务栏效果对比（示例）
+![左侧任务栏效果对比](./assets/sidebar-comparison.png)
+
+### 2. 运行框状态与工具摘要对比
 | 启用前（默认英文思考与运行提示） | 启用后（中文状态与工具摘要） |
 | --- | --- |
 | ![启用前](./assets/running-before.png) | ![启用后](./assets/running-after.png) |
 
-### 2. Windows 图形化一键安装器（v1.2.0）
+### 3. Windows 图形化一键安装器（v1.2.0）
 ![一键安装器界面](./assets/installer-ui.png)
 
 ## 功能说明
