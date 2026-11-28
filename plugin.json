@@ -2,5 +2,6 @@
   "name": "auto-chinese-title",
   "displayName": "自动中文任务标题",
   "description": "Automatically ensures sidebar conversation titles and agent running-status summaries/steps are written in concise Chinese.",
-  "version": "1.1.0"
+  "version": "1.2.0",
+  "logo": "assets/logo.svg"
 }
